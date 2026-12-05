@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "ACC-0001",
+  "masked": "XXXX-XX01",
+  "name": "Synthetic Mule A",
+  "phone": "TEST-PHONE-01",
+  "district": "Khordha",
+  "pattern": "mule_new_account",
+  "age_days": 12,
+  "balance": 900,
+  "known_senders": [],
+  "prior_max_day_inbound": 1500,
+  "credits": [
+   {
+    "ts": "2026-11-30T14:05:00",
+    "amount": 1900,
+    "sender": "NEW-A-01"
+   },
+   {
+    "ts": "2026-11-30T14:09:00",
+    "amount": 2400,
+    "sender": "NEW-A-02"
+   },
+   {
+    "ts": "2026-11-30T14:13:00",
+    "amount": 1500,
+    "sender": "NEW-A-03"
+   },
+   {
+    "ts": "2026-11-30T14:17:00",
+    "amount": 2800,
+    "sender": "NEW-A-04"
+   },
+   {
+    "ts": "2026-11-30T14:21:00",
+    "amount": 2100,
+    "sender": "NEW-A-05"
+   },
+   {
+    "ts": "2026-11-30T14:24:00",
+    "amount": 1750,
+    "sender": "NEW-A-06"
+   },
+   {
+    "ts": "2026-11-30T14:28:00",
+    "amount": 2600,
+    "sender": "NEW-A-07"
+   },
+   {
+    "ts": "2026-11-30T14:32:00",
+    "amount": 1999,
+    "sender": "NEW-A-08"
+   },
+   {
+    "ts": "2026-11-30T14:36:00",
+    "amount": 2200,
+    "sender": "NEW-A-09"
+   },
+   {
+    "ts": "2026-11-30T14:40:00",
+    "amount": 2450,
+    "sender": "NEW-A-10"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T14:55:00",
+    "amount": 20500,
+    "channel": "UPI to unknown"
+   }
+  ],
+  "note": "New account, 10 unknown senders in 35 min, 95% sent out in 15 min."
+ },
+ {
+  "id": "ACC-0002",
+  "masked": "XXXX-XX02",
+  "name": "Synthetic Mule B",
+  "phone": "TEST-PHONE-02",
+  "district": "Khordha",
+  "pattern": "mule_rented_account",
+  "age_days": 410,
+  "balance": 1200,
+  "known_senders": [
+   "FAMILY-01"
+  ],
+  "prior_max_day_inbound": 2000,
+  "credits": [
+   {
+    "ts": "2026-11-30T11:10:00",
+    "amount": 3000,
+    "sender": "NEW-B-01"
+   },
+   {
+    "ts": "2026-11-30T11:17:00",
+    "amount": 2500,
+    "sender": "NEW-B-02"
+   },
+   {
+    "ts": "2026-11-30T11:24:00",
+    "amount": 2800,
+    "sender": "NEW-B-03"
+   },
+   {
+    "ts": "2026-11-30T11:31:00",
+    "amount": 3200,
+    "sender": "NEW-B-04"
+   },
+   {
+    "ts": "2026-11-30T11:39:00",
+    "amount": 2950,
+    "sender": "NEW-B-05"
+   },
+   {
+    "ts": "2026-11-30T11:46:00",
+    "amount": 2700,
+    "sender": "NEW-B-06"
+   },
+   {
+    "ts": "2026-11-30T11:53:00",
+    "amount": 3100,
+    "sender": "NEW-B-07"
+   },
+   {
+    "ts": "2026-11-30T12:00:00",
+    "amount": 2600,
+    "sender": "NEW-B-08"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T12:20:00",
+    "amount": 20500,
+    "channel": "UPI to unknown"
+   }
+  ],
+  "note": "Old, quiet account suddenly used as a pass-through (rented account)."
+ },
+ {
+  "id": "ACC-0003",
+  "masked": "XXXX-XX03",
+  "name": "Synthetic Mule C",
+  "phone": "TEST-PHONE-03",
+  "district": "Puri",
+  "pattern": "mule_slow_cashout",
+  "age_days": 200,
+  "balance": 23400,
+  "known_senders": [],
+  "prior_max_day_inbound": 3000,
+  "credits": [
+   {
+    "ts": "2026-11-30T16:00:00",
+    "amount": 2500,
+    "sender": "NEW-C-01"
+   },
+   {
+    "ts": "2026-11-30T16:06:00",
+    "amount": 2400,
+    "sender": "NEW-C-02"
+   },
+   {
+    "ts": "2026-11-30T16:11:00",
+    "amount": 2600,
+    "sender": "NEW-C-03"
+   },
+   {
+    "ts": "2026-11-30T16:17:00",
+    "amount": 2550,
+    "sender": "NEW-C-04"
+   },
+   {
+    "ts": "2026-11-30T16:22:00",
+    "amount": 2450,
+    "sender": "NEW-C-05"
+   },
+   {
+    "ts": "2026-11-30T16:28:00",
+    "amount": 2500,
+    "sender": "NEW-C-06"
+   },
+   {
+    "ts": "2026-11-30T16:34:00",
+    "amount": 2650,
+    "sender": "NEW-C-07"
+   },
+   {
+    "ts": "2026-11-30T16:39:00",
+    "amount": 2350,
+    "sender": "NEW-C-08"
+   },
+   {
+    "ts": "2026-11-30T16:45:00",
+    "amount": 2500,
+    "sender": "NEW-C-09"
+   }
+  ],
+  "debits": [],
+  "note": "Unknown senders, money not yet moved out. Lands in the medium band."
+ },
+ {
+  "id": "ACC-0004",
+  "masked": "XXXX-XX04",
+  "name": "Synthetic Mule D",
+  "phone": "TEST-PHONE-04",
+  "district": "Cuttack",
+  "pattern": "mule_night",
+  "age_days": 25,
+  "balance": 700,
+  "known_senders": [],
+  "prior_max_day_inbound": 1000,
+  "credits": [
+   {
+    "ts": "2026-11-30T01:10:00",
+    "amount": 1800,
+    "sender": "NEW-D-01"
+   },
+   {
+    "ts": "2026-11-30T01:14:00",
+    "amount": 1800,
+    "sender": "NEW-D-02"
+   },
+   {
+    "ts": "2026-11-30T01:17:00",
+    "amount": 1800,
+    "sender": "NEW-D-03"
+   },
+   {
+    "ts": "2026-11-30T01:21:00",
+    "amount": 1800,
+    "sender": "NEW-D-04"
+   },
+   {
+    "ts": "2026-11-30T01:25:00",
+    "amount": 1800,
+    "sender": "NEW-D-05"
+   },
+   {
+    "ts": "2026-11-30T01:28:00",
+    "amount": 1800,
+    "sender": "NEW-D-06"
+   },
+   {
+    "ts": "2026-11-30T01:32:00",
+    "amount": 1800,
+    "sender": "NEW-D-07"
+   },
+   {
+    "ts": "2026-11-30T01:35:00",
+    "amount": 1800,
+    "sender": "NEW-D-08"
+   },
+   {
+    "ts": "2026-11-30T01:39:00",
+    "amount": 1800,
+    "sender": "NEW-D-09"
+   },
+   {
+    "ts": "2026-11-30T01:43:00",
+    "amount": 1800,
+    "sender": "NEW-D-10"
+   },
+   {
+    "ts": "2026-11-30T01:46:00",
+    "amount": 1800,
+    "sender": "NEW-D-11"
+   },
+   {
+    "ts": "2026-11-30T01:50:00",
+    "amount": 1800,
+    "sender": "NEW-D-12"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T02:05:00",
+    "amount": 18500,
+    "channel": "ATM cash"
+   }
+  ],
+  "note": "Night burst on a young account, cash withdrawn within an hour."
+ },
+ {
+  "id": "ACC-0005",
+  "masked": "XXXX-XX05",
+  "name": "Synthetic Mule E",
+  "phone": "TEST-PHONE-05",
+  "district": "Cuttack",
+  "pattern": "mule_under_threshold",
+  "age_days": 60,
+  "balance": 400,
+  "known_senders": [],
+  "prior_max_day_inbound": 2500,
+  "credits": [
+   {
+    "ts": "2026-11-30T13:00:00",
+    "amount": 4000,
+    "sender": "NEW-E-01"
+   },
+   {
+    "ts": "2026-11-30T13:06:00",
+    "amount": 3900,
+    "sender": "NEW-E-02"
+   },
+   {
+    "ts": "2026-11-30T13:12:00",
+    "amount": 4100,
+    "sender": "NEW-E-03"
+   },
+   {
+    "ts": "2026-11-30T13:18:00",
+    "amount": 3950,
+    "sender": "NEW-E-04"
+   },
+   {
+    "ts": "2026-11-30T13:24:00",
+    "amount": 4050,
+    "sender": "NEW-E-05"
+   },
+   {
+    "ts": "2026-11-30T13:30:00",
+    "amount": 4000,
+    "sender": "NEW-E-06"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T13:50:00",
+    "amount": 24000,
+    "channel": "UPI to unknown"
+   }
+  ],
+  "note": "Stays under the 8-credit trigger on purpose. Medium band."
+ },
+ {
+  "id": "ACC-0006",
+  "masked": "XXXX-XX06",
+  "name": "Synthetic Mule F",
+  "phone": "TEST-PHONE-06",
+  "district": "Cuttack",
+  "pattern": "mule_warmed_senders",
+  "age_days": 300,
+  "balance": 19800,
+  "known_senders": [
+   "WARM-F-01",
+   "WARM-F-02",
+   "WARM-F-03",
+   "WARM-F-04",
+   "WARM-F-05",
+   "WARM-F-06",
+   "WARM-F-07",
+   "WARM-F-08",
+   "WARM-F-09"
+  ],
+  "prior_max_day_inbound": 2500,
+  "credits": [
+   {
+    "ts": "2026-11-30T10:00:00",
+    "amount": 2200,
+    "sender": "WARM-F-01"
+   },
+   {
+    "ts": "2026-11-30T10:05:00",
+    "amount": 2200,
+    "sender": "WARM-F-02"
+   },
+   {
+    "ts": "2026-11-30T10:10:00",
+    "amount": 2200,
+    "sender": "WARM-F-03"
+   },
+   {
+    "ts": "2026-11-30T10:15:00",
+    "amount": 2200,
+    "sender": "WARM-F-04"
+   },
+   {
+    "ts": "2026-11-30T10:20:00",
+    "amount": 2200,
+    "sender": "WARM-F-05"
+   },
+   {
+    "ts": "2026-11-30T10:25:00",
+    "amount": 2200,
+    "sender": "WARM-F-06"
+   },
+   {
+    "ts": "2026-11-30T10:30:00",
+    "amount": 2200,
+    "sender": "WARM-F-07"
+   },
+   {
+    "ts": "2026-11-30T10:35:00",
+    "amount": 2200,
+    "sender": "WARM-F-08"
+   },
+   {
+    "ts": "2026-11-30T10:40:00",
+    "amount": 2200,
+    "sender": "WARM-F-09"
+   }
+  ],
+  "debits": [],
+  "note": "Ring 'warmed' the account with small test payments earlier, so senders look known. The hardest case: it looks like a savings group."
+ },
+ {
+  "id": "ACC-0007",
+  "masked": "XXXX-XX07",
+  "name": "Sabitri (composite persona)",
+  "phone": "TEST-PHONE-07",
+  "district": "Khordha",
+  "pattern": "shg_collection",
+  "age_days": 1400,
+  "balance": 5200,
+  "known_senders": [
+   "SHG-MAA-TARINI-01",
+   "SHG-MAA-TARINI-02",
+   "SHG-MAA-TARINI-03",
+   "SHG-MAA-TARINI-04",
+   "SHG-MAA-TARINI-05",
+   "SHG-MAA-TARINI-06",
+   "SHG-MAA-TARINI-07",
+   "SHG-MAA-TARINI-08",
+   "SHG-MAA-TARINI-09"
+  ],
+  "prior_max_day_inbound": 600,
+  "credits": [
+   {
+    "ts": "2026-11-30T10:20:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-01"
+   },
+   {
+    "ts": "2026-11-30T10:25:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-02"
+   },
+   {
+    "ts": "2026-11-30T10:30:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-03"
+   },
+   {
+    "ts": "2026-11-30T10:35:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-04"
+   },
+   {
+    "ts": "2026-11-30T10:40:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-05"
+   },
+   {
+    "ts": "2026-11-30T10:45:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-06"
+   },
+   {
+    "ts": "2026-11-30T10:50:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-07"
+   },
+   {
+    "ts": "2026-11-30T10:55:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-08"
+   },
+   {
+    "ts": "2026-11-30T11:00:00",
+    "amount": 500,
+    "sender": "SHG-MAA-TARINI-09"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T11:30:00",
+    "amount": 4050,
+    "channel": "UPI to SHG loan account"
+   }
+  ],
+  "note": "Collects monthly SHG dues at the meeting, then pays the group loan by UPI."
+ },
+ {
+  "id": "ACC-0008",
+  "masked": "XXXX-XX08",
+  "name": "Kuni (synthetic)",
+  "phone": "TEST-PHONE-08",
+  "district": "Khordha",
+  "pattern": "shg_collection_new_account",
+  "age_days": 20,
+  "balance": 6200,
+  "known_senders": [],
+  "prior_max_day_inbound": 300,
+  "credits": [
+   {
+    "ts": "2026-11-30T09:30:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-01"
+   },
+   {
+    "ts": "2026-11-30T09:34:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-02"
+   },
+   {
+    "ts": "2026-11-30T09:39:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-03"
+   },
+   {
+    "ts": "2026-11-30T09:43:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-04"
+   },
+   {
+    "ts": "2026-11-30T09:48:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-05"
+   },
+   {
+    "ts": "2026-11-30T09:52:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-06"
+   },
+   {
+    "ts": "2026-11-30T09:56:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-07"
+   },
+   {
+    "ts": "2026-11-30T10:01:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-08"
+   },
+   {
+    "ts": "2026-11-30T10:05:00",
+    "amount": 500,
+    "sender": "SHG-NEW-JAGA-09"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T10:40:00",
+    "amount": 4000,
+    "channel": "UPI to SHG loan account"
+   }
+  ],
+  "note": "New treasurer opened a fresh account for the group. Every sender is new to this account, so it scores HIGH. This is the wrong-hold failure case."
+ },
+ {
+  "id": "ACC-0009",
+  "masked": "XXXX-XX09",
+  "name": "Synthetic SHG C",
+  "phone": "TEST-PHONE-09",
+  "district": "Ganjam",
+  "pattern": "shg_collection",
+  "age_days": 900,
+  "balance": 7800,
+  "known_senders": [
+   "SHG-BHAIRABI-01",
+   "SHG-BHAIRABI-02",
+   "SHG-BHAIRABI-03",
+   "SHG-BHAIRABI-04",
+   "SHG-BHAIRABI-05",
+   "SHG-BHAIRABI-06",
+   "SHG-BHAIRABI-07",
+   "SHG-BHAIRABI-08",
+   "SHG-BHAIRABI-09",
+   "SHG-BHAIRABI-10"
+  ],
+  "prior_max_day_inbound": 400,
+  "credits": [
+   {
+    "ts": "2026-11-30T15:00:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-01"
+   },
+   {
+    "ts": "2026-11-30T15:06:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-02"
+   },
+   {
+    "ts": "2026-11-30T15:11:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-03"
+   },
+   {
+    "ts": "2026-11-30T15:17:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-04"
+   },
+   {
+    "ts": "2026-11-30T15:22:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-05"
+   },
+   {
+    "ts": "2026-11-30T15:28:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-06"
+   },
+   {
+    "ts": "2026-11-30T15:33:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-07"
+   },
+   {
+    "ts": "2026-11-30T15:39:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-08"
+   },
+   {
+    "ts": "2026-11-30T15:44:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-09"
+   },
+   {
+    "ts": "2026-11-30T15:50:00",
+    "amount": 300,
+    "sender": "SHG-BHAIRABI-10"
+   }
+  ],
+  "debits": [],
+  "note": "SHG dues collected, money kept for next week's group loan."
+ },
+ {
+  "id": "ACC-0010",
+  "masked": "XXXX-XX10",
+  "name": "Synthetic SHG D",
+  "phone": "TEST-PHONE-10",
+  "district": "Khordha",
+  "pattern": "shg_collection_regular",
+  "age_days": 1200,
+  "balance": 9100,
+  "known_senders": [
+   "SHG-REGULAR-01",
+   "SHG-REGULAR-02",
+   "SHG-REGULAR-03",
+   "SHG-REGULAR-04",
+   "SHG-REGULAR-05",
+   "SHG-REGULAR-06",
+   "SHG-REGULAR-07",
+   "SHG-REGULAR-08",
+   "SHG-REGULAR-09",
+   "SHG-REGULAR-10"
+  ],
+  "prior_max_day_inbound": 4000,
+  "credits": [
+   {
+    "ts": "2026-11-30T11:00:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-01"
+   },
+   {
+    "ts": "2026-11-30T11:05:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-02"
+   },
+   {
+    "ts": "2026-11-30T11:10:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-03"
+   },
+   {
+    "ts": "2026-11-30T11:15:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-04"
+   },
+   {
+    "ts": "2026-11-30T11:20:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-05"
+   },
+   {
+    "ts": "2026-11-30T11:25:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-06"
+   },
+   {
+    "ts": "2026-11-30T11:30:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-07"
+   },
+   {
+    "ts": "2026-11-30T11:35:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-08"
+   },
+   {
+    "ts": "2026-11-30T11:40:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-09"
+   },
+   {
+    "ts": "2026-11-30T11:45:00",
+    "amount": 400,
+    "sender": "SHG-REGULAR-10"
+   }
+  ],
+  "debits": [],
+  "note": "Same collection every month, so the volume is normal for this account."
+ },
+ {
+  "id": "ACC-0011",
+  "masked": "XXXX-XX11",
+  "name": "Synthetic Wage A",
+  "phone": "TEST-PHONE-11",
+  "district": "Khordha",
+  "pattern": "wage_credit",
+  "age_days": 700,
+  "balance": 3160,
+  "known_senders": [
+   "EMPLOYER-CONTRACTOR"
+  ],
+  "prior_max_day_inbound": 9800,
+  "credits": [
+   {
+    "ts": "2026-11-30T09:05:00",
+    "amount": 9800,
+    "sender": "EMPLOYER-CONTRACTOR"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T10:30:00",
+    "amount": 8330,
+    "channel": "ATM cash"
+   }
+  ],
+  "note": "Monthly wage, mostly withdrawn as cash the same morning."
+ },
+ {
+  "id": "ACC-0012",
+  "masked": "XXXX-XX12",
+  "name": "Synthetic Wage B",
+  "phone": "TEST-PHONE-12",
+  "district": "Khordha",
+  "pattern": "wage_credit",
+  "age_days": 1500,
+  "balance": 2640,
+  "known_senders": [
+   "EMPLOYER-CONTRACTOR"
+  ],
+  "prior_max_day_inbound": 7200,
+  "credits": [
+   {
+    "ts": "2026-11-30T09:05:00",
+    "amount": 7200,
+    "sender": "EMPLOYER-CONTRACTOR"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T10:30:00",
+    "amount": 6120,
+    "channel": "ATM cash"
+   }
+  ],
+  "note": "Monthly wage, mostly withdrawn as cash the same morning."
+ },
+ {
+  "id": "ACC-0013",
+  "masked": "XXXX-XX13",
+  "name": "Synthetic Wage C",
+  "phone": "TEST-PHONE-13",
+  "district": "Cuttack",
+  "pattern": "wage_credit",
+  "age_days": 300,
+  "balance": 3440,
+  "known_senders": [
+   "EMPLOYER-CONTRACTOR"
+  ],
+  "prior_max_day_inbound": 11200,
+  "credits": [
+   {
+    "ts": "2026-11-30T09:05:00",
+    "amount": 11200,
+    "sender": "EMPLOYER-CONTRACTOR"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T10:30:00",
+    "amount": 9520,
+    "channel": "ATM cash"
+   }
+  ],
+  "note": "Monthly wage, mostly withdrawn as cash the same morning."
+ },
+ {
+  "id": "ACC-0014",
+  "masked": "XXXX-XX14",
+  "name": "Synthetic Crew Leader",
+  "phone": "TEST-PHONE-14",
+  "district": "Cuttack",
+  "pattern": "wage_crew_payout",
+  "age_days": 950,
+  "balance": 2100,
+  "known_senders": [
+   "EMPLOYER-ROADWORKS"
+  ],
+  "prior_max_day_inbound": 36000,
+  "credits": [
+   {
+    "ts": "2026-11-30T09:00:00",
+    "amount": 36000,
+    "sender": "EMPLOYER-ROADWORKS"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T09:30:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:31:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:32:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:33:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:34:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:35:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:36:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   },
+   {
+    "ts": "2026-11-30T09:37:00",
+    "amount": 4300,
+    "channel": "UPI to crew member"
+   }
+  ],
+  "note": "Contractor pays the whole crew to the leader, who pays each worker by UPI."
+ },
+ {
+  "id": "ACC-0015",
+  "masked": "XXXX-XX15",
+  "name": "Synthetic Family A",
+  "phone": "TEST-PHONE-15",
+  "district": "Khordha",
+  "pattern": "festival_remittance",
+  "age_days": 2000,
+  "balance": 14500,
+  "known_senders": [
+   "FAM-DAS-01",
+   "FAM-DAS-02",
+   "FAM-DAS-03",
+   "FAM-DAS-04",
+   "FAM-DAS-05"
+  ],
+  "prior_max_day_inbound": 1500,
+  "credits": [
+   {
+    "ts": "2026-11-30T18:00:00",
+    "amount": 1000,
+    "sender": "FAM-DAS-01"
+   },
+   {
+    "ts": "2026-11-30T18:08:00",
+    "amount": 1500,
+    "sender": "FAM-DAS-02"
+   },
+   {
+    "ts": "2026-11-30T18:16:00",
+    "amount": 500,
+    "sender": "FAM-DAS-03"
+   },
+   {
+    "ts": "2026-11-30T18:24:00",
+    "amount": 2000,
+    "sender": "FAM-DAS-04"
+   },
+   {
+    "ts": "2026-11-30T18:31:00",
+    "amount": 1000,
+    "sender": "FAM-DAS-05"
+   },
+   {
+    "ts": "2026-11-30T18:39:00",
+    "amount": 1000,
+    "sender": "FAM-DAS-06"
+   },
+   {
+    "ts": "2026-11-30T18:47:00",
+    "amount": 500,
+    "sender": "FAM-DAS-07"
+   },
+   {
+    "ts": "2026-11-30T18:55:00",
+    "amount": 1500,
+    "sender": "FAM-DAS-08"
+   }
+  ],
+  "debits": [],
+  "note": "Nuakhai gifts from eight relatives in one evening; three are first-time senders."
+ },
+ {
+  "id": "ACC-0016",
+  "masked": "XXXX-XX16",
+  "name": "Synthetic Family B",
+  "phone": "TEST-PHONE-16",
+  "district": "Cuttack",
+  "pattern": "festival_remittance",
+  "age_days": 1280,
+  "balance": 6000,
+  "known_senders": [
+   "FAM-16-01",
+   "FAM-16-02",
+   "FAM-16-03",
+   "FAM-16-04",
+   "FAM-16-05"
+  ],
+  "prior_max_day_inbound": 1200,
+  "credits": [
+   {
+    "ts": "2026-11-30T19:00:00",
+    "amount": 1000,
+    "sender": "FAM-16-01"
+   },
+   {
+    "ts": "2026-11-30T19:30:00",
+    "amount": 1000,
+    "sender": "FAM-16-02"
+   },
+   {
+    "ts": "2026-11-30T20:00:00",
+    "amount": 1000,
+    "sender": "FAM-16-03"
+   },
+   {
+    "ts": "2026-11-30T20:30:00",
+    "amount": 1000,
+    "sender": "FAM-16-04"
+   },
+   {
+    "ts": "2026-11-30T21:00:00",
+    "amount": 1000,
+    "sender": "FAM-16-05"
+   }
+  ],
+  "debits": [],
+  "note": "Festival money from known relatives over two hours."
+ },
+ {
+  "id": "ACC-0017",
+  "masked": "XXXX-XX17",
+  "name": "Synthetic Family C",
+  "phone": "TEST-PHONE-17",
+  "district": "Ganjam",
+  "pattern": "festival_remittance",
+  "age_days": 1310,
+  "balance": 6000,
+  "known_senders": [
+   "FAM-17-01",
+   "FAM-17-02",
+   "FAM-17-03",
+   "FAM-17-04",
+   "FAM-17-05",
+   "FAM-17-06"
+  ],
+  "prior_max_day_inbound": 1200,
+  "credits": [
+   {
+    "ts": "2026-11-30T19:00:00",
+    "amount": 1000,
+    "sender": "FAM-17-01"
+   },
+   {
+    "ts": "2026-11-30T19:24:00",
+    "amount": 1000,
+    "sender": "FAM-17-02"
+   },
+   {
+    "ts": "2026-11-30T19:48:00",
+    "amount": 1000,
+    "sender": "FAM-17-03"
+   },
+   {
+    "ts": "2026-11-30T20:12:00",
+    "amount": 1000,
+    "sender": "FAM-17-04"
+   },
+   {
+    "ts": "2026-11-30T20:36:00",
+    "amount": 1000,
+    "sender": "FAM-17-05"
+   },
+   {
+    "ts": "2026-11-30T21:00:00",
+    "amount": 1000,
+    "sender": "FAM-17-06"
+   }
+  ],
+  "debits": [],
+  "note": "Festival money from known relatives over two hours."
+ },
+ {
+  "id": "ACC-0018",
+  "masked": "XXXX-XX18",
+  "name": "Synthetic Family D",
+  "phone": "TEST-PHONE-18",
+  "district": "Cuttack",
+  "pattern": "festival_remittance",
+  "age_days": 1340,
+  "balance": 6000,
+  "known_senders": [
+   "FAM-18-01",
+   "FAM-18-02",
+   "FAM-18-03",
+   "FAM-18-04"
+  ],
+  "prior_max_day_inbound": 1200,
+  "credits": [
+   {
+    "ts": "2026-11-30T19:00:00",
+    "amount": 1000,
+    "sender": "FAM-18-01"
+   },
+   {
+    "ts": "2026-11-30T19:40:00",
+    "amount": 1000,
+    "sender": "FAM-18-02"
+   },
+   {
+    "ts": "2026-11-30T20:20:00",
+    "amount": 1000,
+    "sender": "FAM-18-03"
+   },
+   {
+    "ts": "2026-11-30T21:00:00",
+    "amount": 1000,
+    "sender": "FAM-18-04"
+   }
+  ],
+  "debits": [],
+  "note": "Festival money from known relatives over two hours."
+ },
+ {
+  "id": "ACC-0019",
+  "masked": "XXXX-XX19",
+  "name": "Synthetic Pensioner A",
+  "phone": "TEST-PHONE-19",
+  "district": "Ganjam",
+  "pattern": "pension",
+  "age_days": 3000,
+  "balance": 4200,
+  "known_senders": [
+   "STATE-PENSION"
+  ],
+  "prior_max_day_inbound": 3000,
+  "credits": [
+   {
+    "ts": "2026-11-30T08:00:00",
+    "amount": 3000,
+    "sender": "STATE-PENSION"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T11:00:00",
+    "amount": 2000,
+    "channel": "Bank Mitra cash"
+   }
+  ],
+  "note": "Monthly pension withdrawn through a Bank Mitra."
+ },
+ {
+  "id": "ACC-0020",
+  "masked": "XXXX-XX20",
+  "name": "Synthetic Pensioner B",
+  "phone": "TEST-PHONE-20",
+  "district": "Puri",
+  "pattern": "pension",
+  "age_days": 3000,
+  "balance": 4200,
+  "known_senders": [
+   "STATE-PENSION"
+  ],
+  "prior_max_day_inbound": 3000,
+  "credits": [
+   {
+    "ts": "2026-11-30T08:00:00",
+    "amount": 3000,
+    "sender": "STATE-PENSION"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T11:00:00",
+    "amount": 2000,
+    "channel": "Bank Mitra cash"
+   }
+  ],
+  "note": "Monthly pension withdrawn through a Bank Mitra."
+ },
+ {
+  "id": "ACC-0021",
+  "masked": "XXXX-XX21",
+  "name": "Synthetic Pensioner C",
+  "phone": "TEST-PHONE-21",
+  "district": "Khordha",
+  "pattern": "pension",
+  "age_days": 3000,
+  "balance": 4200,
+  "known_senders": [
+   "STATE-PENSION"
+  ],
+  "prior_max_day_inbound": 3000,
+  "credits": [
+   {
+    "ts": "2026-11-30T08:00:00",
+    "amount": 3000,
+    "sender": "STATE-PENSION"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T11:00:00",
+    "amount": 2000,
+    "channel": "Bank Mitra cash"
+   }
+  ],
+  "note": "Monthly pension withdrawn through a Bank Mitra."
+ },
+ {
+  "id": "ACC-0022",
+  "masked": "XXXX-XX22",
+  "name": "Synthetic Shop A",
+  "phone": "TEST-PHONE-22",
+  "district": "Cuttack",
+  "pattern": "small_shop",
+  "age_days": 500,
+  "balance": 8800,
+  "known_senders": [],
+  "prior_max_day_inbound": 900,
+  "credits": [
+   {
+    "ts": "2026-11-30T17:00:00",
+    "amount": 120,
+    "sender": "CUST-NEW-01"
+   },
+   {
+    "ts": "2026-11-30T17:06:00",
+    "amount": 80,
+    "sender": "CUST-NEW-02"
+   },
+   {
+    "ts": "2026-11-30T17:11:00",
+    "amount": 250,
+    "sender": "CUST-NEW-03"
+   },
+   {
+    "ts": "2026-11-30T17:16:00",
+    "amount": 60,
+    "sender": "CUST-NEW-04"
+   },
+   {
+    "ts": "2026-11-30T17:22:00",
+    "amount": 300,
+    "sender": "CUST-NEW-05"
+   },
+   {
+    "ts": "2026-11-30T17:28:00",
+    "amount": 150,
+    "sender": "CUST-NEW-06"
+   },
+   {
+    "ts": "2026-11-30T17:33:00",
+    "amount": 90,
+    "sender": "CUST-NEW-07"
+   },
+   {
+    "ts": "2026-11-30T17:38:00",
+    "amount": 200,
+    "sender": "CUST-NEW-08"
+   },
+   {
+    "ts": "2026-11-30T17:44:00",
+    "amount": 110,
+    "sender": "CUST-NEW-09"
+   },
+   {
+    "ts": "2026-11-30T17:50:00",
+    "amount": 70,
+    "sender": "CUST-NEW-10"
+   },
+   {
+    "ts": "2026-11-30T17:55:00",
+    "amount": 180,
+    "sender": "CUST-NEW-11"
+   }
+  ],
+  "debits": [],
+  "note": "Haat-day UPI sales, mostly new customers. Scores MEDIUM (look-alike)."
+ },
+ {
+  "id": "ACC-0023",
+  "masked": "XXXX-XX23",
+  "name": "Synthetic Shop B",
+  "phone": "TEST-PHONE-23",
+  "district": "Ganjam",
+  "pattern": "small_shop",
+  "age_days": 650,
+  "balance": 6100,
+  "known_senders": [],
+  "prior_max_day_inbound": 700,
+  "credits": [
+   {
+    "ts": "2026-11-30T18:00:00",
+    "amount": 220,
+    "sender": "CUST-B-01"
+   },
+   {
+    "ts": "2026-11-30T18:06:00",
+    "amount": 140,
+    "sender": "CUST-B-02"
+   },
+   {
+    "ts": "2026-11-30T18:12:00",
+    "amount": 90,
+    "sender": "CUST-B-03"
+   },
+   {
+    "ts": "2026-11-30T18:19:00",
+    "amount": 300,
+    "sender": "CUST-B-04"
+   },
+   {
+    "ts": "2026-11-30T18:25:00",
+    "amount": 260,
+    "sender": "CUST-B-05"
+   },
+   {
+    "ts": "2026-11-30T18:31:00",
+    "amount": 180,
+    "sender": "CUST-B-06"
+   },
+   {
+    "ts": "2026-11-30T18:38:00",
+    "amount": 75,
+    "sender": "CUST-B-07"
+   },
+   {
+    "ts": "2026-11-30T18:44:00",
+    "amount": 400,
+    "sender": "CUST-B-08"
+   },
+   {
+    "ts": "2026-11-30T18:50:00",
+    "amount": 130,
+    "sender": "CUST-B-09"
+   }
+  ],
+  "debits": [],
+  "note": "Evening market, new customers."
+ },
+ {
+  "id": "ACC-0024",
+  "masked": "XXXX-XX24",
+  "name": "Synthetic Shop C",
+  "phone": "TEST-PHONE-24",
+  "district": "Puri",
+  "pattern": "small_shop_regulars",
+  "age_days": 1100,
+  "balance": 12000,
+  "known_senders": [
+   "CUST-REG-01",
+   "CUST-REG-02",
+   "CUST-REG-03",
+   "CUST-REG-04",
+   "CUST-REG-05",
+   "CUST-REG-06",
+   "CUST-REG-07",
+   "CUST-REG-08"
+  ],
+  "prior_max_day_inbound": 1000,
+  "credits": [
+   {
+    "ts": "2026-11-30T08:00:00",
+    "amount": 60,
+    "sender": "CUST-REG-01"
+   },
+   {
+    "ts": "2026-11-30T08:06:00",
+    "amount": 40,
+    "sender": "CUST-REG-02"
+   },
+   {
+    "ts": "2026-11-30T08:11:00",
+    "amount": 80,
+    "sender": "CUST-REG-03"
+   },
+   {
+    "ts": "2026-11-30T08:17:00",
+    "amount": 50,
+    "sender": "CUST-REG-04"
+   },
+   {
+    "ts": "2026-11-30T08:22:00",
+    "amount": 70,
+    "sender": "CUST-REG-05"
+   },
+   {
+    "ts": "2026-11-30T08:28:00",
+    "amount": 45,
+    "sender": "CUST-REG-06"
+   },
+   {
+    "ts": "2026-11-30T08:33:00",
+    "amount": 30,
+    "sender": "CUST-REG-07"
+   },
+   {
+    "ts": "2026-11-30T08:39:00",
+    "amount": 90,
+    "sender": "CUST-REG-08"
+   },
+   {
+    "ts": "2026-11-30T08:44:00",
+    "amount": 55,
+    "sender": "CUST-REG-09"
+   },
+   {
+    "ts": "2026-11-30T08:50:00",
+    "amount": 65,
+    "sender": "CUST-REG-10"
+   }
+  ],
+  "debits": [],
+  "note": "Tea stall, mostly regular customers."
+ },
+ {
+  "id": "ACC-0025",
+  "masked": "XXXX-XX25",
+  "name": "Synthetic Shop D",
+  "phone": "TEST-PHONE-25",
+  "district": "Puri",
+  "pattern": "small_shop_regulars",
+  "age_days": 1300,
+  "balance": 9900,
+  "known_senders": [
+   "CUST-D-01",
+   "CUST-D-02",
+   "CUST-D-03",
+   "CUST-D-04",
+   "CUST-D-05",
+   "CUST-D-06",
+   "CUST-D-07",
+   "CUST-D-08",
+   "CUST-D-09"
+  ],
+  "prior_max_day_inbound": 3000,
+  "credits": [
+   {
+    "ts": "2026-11-30T12:00:00",
+    "amount": 100,
+    "sender": "CUST-D-01"
+   },
+   {
+    "ts": "2026-11-30T12:07:00",
+    "amount": 100,
+    "sender": "CUST-D-02"
+   },
+   {
+    "ts": "2026-11-30T12:14:00",
+    "amount": 100,
+    "sender": "CUST-D-03"
+   },
+   {
+    "ts": "2026-11-30T12:21:00",
+    "amount": 100,
+    "sender": "CUST-D-04"
+   },
+   {
+    "ts": "2026-11-30T12:28:00",
+    "amount": 100,
+    "sender": "CUST-D-05"
+   },
+   {
+    "ts": "2026-11-30T12:34:00",
+    "amount": 100,
+    "sender": "CUST-D-06"
+   },
+   {
+    "ts": "2026-11-30T12:41:00",
+    "amount": 100,
+    "sender": "CUST-D-07"
+   },
+   {
+    "ts": "2026-11-30T12:48:00",
+    "amount": 100,
+    "sender": "CUST-D-08"
+   },
+   {
+    "ts": "2026-11-30T12:55:00",
+    "amount": 100,
+    "sender": "CUST-D-09"
+   }
+  ],
+  "debits": [],
+  "note": "Mobile recharge shop; same customers every week."
+ },
+ {
+  "id": "ACC-0026",
+  "masked": "XXXX-XX26",
+  "name": "Synthetic Migrant Wife A",
+  "phone": "TEST-PHONE-26",
+  "district": "Cuttack",
+  "pattern": "migrant_remittance",
+  "age_days": 1600,
+  "balance": 3500,
+  "known_senders": [
+   "HUSBAND-SURAT"
+  ],
+  "prior_max_day_inbound": 6000,
+  "credits": [
+   {
+    "ts": "2026-11-30T20:00:00",
+    "amount": 6000,
+    "sender": "HUSBAND-SURAT"
+   }
+  ],
+  "debits": [
+   {
+    "ts": "2026-11-30T20:40:00",
+    "amount": 5000,
+    "channel": "UPI to grocery"
+   }
+  ],
+  "note": "Monthly money from husband working in Surat."
+ },
+ {
+  "id": "ACC-0027",
+  "masked": "XXXX-XX27",
+  "name": "Synthetic Migrant Wife B",
+  "phone": "TEST-PHONE-27",
+  "district": "Cuttack",
+  "pattern": "migrant_remittance",
+  "age_days": 900,
+  "balance": 2500,
+  "known_senders": [
+   "HUSBAND-CHENNAI"
+  ],
+  "prior_max_day_inbound": 4000,
+  "credits": [
+   {
+    "ts": "2026-11-30T21:00:00",
+    "amount": 4000,
+    "sender": "HUSBAND-CHENNAI"
+   }
+  ],
+  "debits": [],
+  "note": "Monthly money from husband."
+ },
+ {
+  "id": "ACC-0028",
+  "masked": "XXXX-XX28",
+  "name": "Synthetic Night Worker",
+  "phone": "TEST-PHONE-28",
+  "district": "Puri",
+  "pattern": "night_shift_wage",
+  "age_days": 700,
+  "balance": 5200,
+  "known_senders": [
+   "EMPLOYER-FACTORY"
+  ],
+  "prior_max_day_inbound": 8000,
+  "credits": [
+   {
+    "ts": "2026-11-30T02:30:00",
+    "amount": 8000,
+    "sender": "EMPLOYER-FACTORY"
+   }
+  ],
+  "debits": [],
+  "note": "Factory pays at shift end, 2:30 am."
+ },
+ {
+  "id": "ACC-0029",
+  "masked": "XXXX-XX29",
+  "name": "Synthetic DBT Beneficiary",
+  "phone": "TEST-PHONE-29",
+  "district": "Khordha",
+  "pattern": "dbt_new_account",
+  "age_days": 10,
+  "balance": 2000,
+  "known_senders": [],
+  "prior_max_day_inbound": 0,
+  "credits": [
+   {
+    "ts": "2026-11-30T10:00:00",
+    "amount": 2000,
+    "sender": "GOVT-DBT"
+   }
+  ],
+  "debits": [],
+  "note": "New Jan Dhan style account; first government benefit credit."
+ },
+ {
+  "id": "ACC-0030",
+  "masked": "XXXX-XX30",
+  "name": "Synthetic Student",
+  "phone": "TEST-PHONE-30",
+  "district": "Khordha",
+  "pattern": "scholarship_new_account",
+  "age_days": 15,
+  "balance": 12000,
+  "known_senders": [],
+  "prior_max_day_inbound": 0,
+  "credits": [
+   {
+    "ts": "2026-11-30T12:00:00",
+    "amount": 12000,
+    "sender": "SCHOLARSHIP-PORTAL"
+   }
+  ],
+  "debits": [],
+  "note": "New account, scholarship credit."
+ }
+]
